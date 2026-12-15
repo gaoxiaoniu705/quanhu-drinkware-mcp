@@ -1,0 +1,40 @@
+{
+  "name": "quanhu-drinkware-mcp",
+  "version": "1.0.0",
+  "description": "Public read-only MCP server for Quanhu Drinkware (Wuyi, China): search 64 in-house 304 stainless steel bottles, tumblers, coffee mugs & 64 oz jugs, calculate 20GP/40HQ container CBM, and get direct factory FOB Ningbo pricing & RFQ contacts.",
+  "type": "module",
+  "main": "./src/mcp-core.mjs",
+  "bin": {
+    "quanhu-drinkware-mcp": "./src/cli.mjs"
+  },
+  "scripts": {
+    "start": "node ./src/cli.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "homepage": "https://quanhudrinkware.com/?utm_source=github_mcp&utm_medium=referral&utm_campaign=inhouse_64_steel",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/gaoxiaoniu705/quanhu-drinkware-mcp.git"
+  },
+  "keywords": [
+    "mcp",
+    "mcp-server",
+    "model-context-protocol",
+    "b2b",
+    "procurement",
+    "sourcing",
+    "manufacturing",
+    "oem",
+    "odm",
+    "drinkware",
+    "stainless-steel",
+    "water-bottle",
+    "tumbler",
+    "cbm-calculator",
+    "container-loading"
+  ],
+  "author": "Quanhu Drinkware (Zhejiang Qualflask Industry & Trade Co., Ltd.) <info@quanhudrinkware.com>",
+  "license": "MIT"
+}

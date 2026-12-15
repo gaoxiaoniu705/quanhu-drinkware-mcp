@@ -1,0 +1,22 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.gaoxiaoniu705/quanhu-drinkware-mcp",
+  "title": "Quanhu Drinkware OEM/ODM Factory Catalog & CBM Calculator",
+  "description": "Read-only B2B procurement MCP server for 64 in-house 304 stainless steel drinkware SKUs, FOB Ningbo pricing, and 20GP/40HQ CBM.",
+  "version": "1.0.0",
+  "websiteUrl": "https://quanhudrinkware.com/?utm_source=mcp_registry&utm_medium=referral&utm_campaign=inhouse_64_steel",
+  "repository": {
+    "url": "https://github.com/gaoxiaoniu705/quanhu-drinkware-mcp",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://quanhu-drinkware-mcp.gaoxiaoniu705.workers.dev/mcp"
+    },
+    {
+      "type": "sse",
+      "url": "https://quanhu-drinkware-mcp.gaoxiaoniu705.workers.dev/sse"
+    }
+  ]
+}

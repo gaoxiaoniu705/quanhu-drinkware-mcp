@@ -1,0 +1,6 @@
+# Isolated Read-Only Public MCP Worker for Quanhu Drinkware
+# Physically isolated from quanhu-inquiry (/api/inquiry): zero D1 bindings, zero email bindings, zero quanhudrinkware.com routes.
+name = "quanhu-drinkware-mcp"
+main = "src/worker.mjs"
+compatibility_date = "2025-12-01"
+workers_dev = true
